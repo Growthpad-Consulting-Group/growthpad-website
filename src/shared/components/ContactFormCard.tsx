@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Icon } from "@iconify/react";
 import { useGoogleReCaptcha } from "react-google-recaptcha-v3";
 import CtaButton from "@/shared/components/CtaButton";
@@ -40,6 +40,10 @@ export default function ContactFormCard({
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [service, setService] = useState<string>(selectedService || "");
+
+  useEffect(() => {
+    setService(selectedService || "");
+  }, [selectedService]);
 
   const { executeRecaptcha } = useGoogleReCaptcha();
 
