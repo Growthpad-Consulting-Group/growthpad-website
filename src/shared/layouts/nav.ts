@@ -19,4 +19,6 @@ export const footerLinks: NavLink[] = [
   { label: "Careers", href: "/careers" },
   { label: "Blog", href: "/blog" },
   { label: "Tenders", href: "/tenders" },
+  { label: "FAQ", href: "/faq" },
+  { label: "Knowledge Base", href: "/knowledge-base" },
 ];
