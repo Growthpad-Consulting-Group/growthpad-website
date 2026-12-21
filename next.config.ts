@@ -32,6 +32,12 @@ const nextConfig: NextConfig = {
     imageSizes: [64, 96, 128, 256, 384],
     minimumCacheTTL: 2678400,
   },
+  async rewrites() {
+    return [
+      // Standalone MELA landing page (public/mela.html)
+      { source: "/mela", destination: "/mela.html" },
+    ];
+  },
   async redirects() {
     const posts = await getBlogSlugsForRedirects();
     const blogRedirects = posts.map(({ slug, categorySlug }) => ({
