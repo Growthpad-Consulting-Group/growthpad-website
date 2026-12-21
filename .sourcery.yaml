@@ -1,0 +1,5 @@
+# Sourcery configuration.
+# The standalone campaign page is a single generated HTML file with inlined
+# images and scripts, which makes PR diffs too large for review.
+ignore:
+  - public/marketing.html
