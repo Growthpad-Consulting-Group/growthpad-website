@@ -34,6 +34,8 @@ const nextConfig: NextConfig = {
   },
   async rewrites() {
     return [
+      // Standalone LMS landing page (public/lms.html)
+      { source: "/lms", destination: "/lms.html" },
       // Standalone campaign landing page (public/marketing.html)
       { source: "/marketing", destination: "/marketing.html" },
     ];
