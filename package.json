@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "node scripts/generate-static-routes.mjs && next dev",
     "prebuild": "node scripts/generate-static-routes.mjs",
-    "build": "next build && opennextjs-cloudflare build",
+    "build": "next build && opennextjs-cloudflare build --skipNextBuild",
     "start": "next start",
     "lint": "eslint",
     "cf:build": "node scripts/generate-static-routes.mjs && opennextjs-cloudflare build",
