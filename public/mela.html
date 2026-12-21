@@ -3355,7 +3355,7 @@ listen('[data-sector]',(i,btn)=>{
         data.detail && 'Success: ' + data.detail,
         data.context && 'Brief: ' + data.context,
         'Job title: ' + data.role,
-        'Organisation size: ' + data.size,
+        data.size && 'Organisation size: ' + data.size,
         utm && 'Campaign link: ' + utm
       ].filter(Boolean).join('\n\n')
     };
