@@ -32,6 +32,12 @@ const nextConfig: NextConfig = {
     imageSizes: [64, 96, 128, 256, 384],
     minimumCacheTTL: 2678400,
   },
+  async rewrites() {
+    return [
+      // Standalone LMS landing page (public/lms.html)
+      { source: "/lms", destination: "/lms.html" },
+    ];
+  },
   async redirects() {
     const posts = await getBlogSlugsForRedirects();
     const blogRedirects = posts.map(({ slug, categorySlug }) => ({
