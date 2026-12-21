@@ -32,6 +32,12 @@ const nextConfig: NextConfig = {
     imageSizes: [64, 96, 128, 256, 384],
     minimumCacheTTL: 2678400,
   },
+  async rewrites() {
+    return [
+      // Standalone campaign landing page (public/marketing.html)
+      { source: "/marketing", destination: "/marketing.html" },
+    ];
+  },
   async redirects() {
     const posts = await getBlogSlugsForRedirects();
     const blogRedirects = posts.map(({ slug, categorySlug }) => ({
