@@ -34,6 +34,8 @@ const nextConfig: NextConfig = {
   },
   async rewrites() {
     return [
+      // Standalone software landing page (public/software.html)
+      { source: "/software", destination: "/software.html" },
       // Standalone MELA landing page (public/mela.html)
       { source: "/mela", destination: "/mela.html" },
       // Standalone LMS landing page (public/lms.html)
